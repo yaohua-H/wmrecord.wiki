@@ -1,3 +1,26 @@
+5/24 - 6/1
+## 上周进度
+在系统演化方向上深入学习，在微服务的可维护性分析方面的进行了研究。
+* 了解到从不同的视角与采用不同的微服务可维护性度量指标对微服务的可维护性进行研究分析
+* 精读论文, 基于多源特征空间的微服务可维护性评估。
+
+通读文献
+* A Decomposition and Metric-Based Evaluation Framework for Microservices
+* From Monolith to Microservices: A Classification of Refactoring Approaches
+* Functionality-oriented Microservice Extraction Based on Execution Trace Clustering
+* Service Candidate Identification from Monolithic Systems based on Execution Traces
+
+## 本周计划
+深入学习关于可维护性分析的度量指标
+
+
+
+
+
+
+
+
+============================================================================<br />
 5/17 - 5/23
 # 本周进度
 本周通读了软件学报，计算机学报，计算机发展与研究学报等关于软件系统生态演化相关的论文，对于微服务，系统演化，软件质量与其不确定关系有了一定程度的认识。
