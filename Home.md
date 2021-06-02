@@ -5,10 +5,17 @@
 * 精读论文, 基于多源特征空间的微服务可维护性评估。
 
 通读文献
+
 * A Decomposition and Metric-Based Evaluation Framework for Microservices
+  * 以执行轨迹为输入, 度量Coupling BetweenMicroservice(CBM)、number of CLasses per Microservice(CLA)、number of DUPlicated classes(DUP)和Frequency of External Calls(FEC)
+
 * From Monolith to Microservices: A Classification of Refactoring Approaches
+  *  面向对象质量度量指标应用于微服务评估中
 * Functionality-oriented Microservice Extraction Based on Execution Trace Clustering
+  * 根据接口信息来评估接口个数、接口内聚性、操作个数等, 认为接口数和操作数越少且接口越内聚, 服务的功能越内聚, 就越有可能满足单一职责原则
 * Service Candidate Identification from Monolithic Systems based on Execution Traces
+  * 从模块性、功能性、演化性这3个维度设计了8个指标评估拆分结果的合理性
+
 
 ## 本周计划
 深入学习关于可维护性分析的度量指标
